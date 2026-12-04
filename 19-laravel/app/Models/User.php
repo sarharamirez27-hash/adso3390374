@@ -29,4 +29,9 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+    # Relationship: One User has many Adoptions (1:N)
+    public function adoptions (){
+        return $this->hasMany(Adoption::class);
+    }
+    
 }

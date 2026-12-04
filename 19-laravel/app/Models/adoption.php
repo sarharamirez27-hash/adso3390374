@@ -8,5 +8,13 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 
 class adoption extends Model
 {
-    //
+    # Relationship: One Adoption belongs to user
+    public function user(){
+        return $this->belongsTo(User::class);
+    }
+
+    # Relationship: One Adoption belongs to user
+    public function pet(){
+        return $this->belongsTo(Pet::class);
+    }
 }
